@@ -1,0 +1,12 @@
+*.exe
+*.out
+*.o
+*.a
+*.so
+*.dll
+.vscode/
+file_creation_dates.md
+
+#all python files
+*.py
+
